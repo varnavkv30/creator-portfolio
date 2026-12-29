@@ -27,7 +27,7 @@ export default function Page() {
       <div className="ghost" aria-hidden="true" data-depth="-14">VARNA</div>
       <div className="figure">
         <p className="word l script" aria-hidden="true" data-depth="26">visual</p>
-        <div className="cut" data-depth="10"><img src="/assets/hero-cut.png" alt="Varna VK smiling in sunglasses, a black tee and jeans, hand on hip" /></div>
+        <div className="cut" data-depth="10"><img src="/assets/hero-cut.webp" alt="Varna VK smiling in sunglasses, a black tee and jeans, hand on hip" /></div>
         <p className="word r script" aria-hidden="true" data-depth="26">stories</p>
         <div className="tag t1" data-depth="44"><span className="pill">UGC creator</span></div>
         <div className="tag t2" data-depth="36"><span className="pill gold">Beauty</span></div>
