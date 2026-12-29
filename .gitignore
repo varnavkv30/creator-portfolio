@@ -1,0 +1,10 @@
+node_modules
+.next
+.DS_Store
+.env*
+
+# source material and the old single-file mockups, kept locally only
+/*.mp4
+/WhatsApp*
+/mockup*.html
+/assets
