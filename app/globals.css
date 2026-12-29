@@ -175,7 +175,7 @@ section{position:relative}
 /* contact */
 .contact{min-height:100vh;padding:13vh 6vw 3vh;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden}
 .contact .script{font-size:2.2rem;color:var(--maroon)}
-.contact h2{font-size:clamp(3rem,8.5vw,8rem);color:var(--maroon);display:inline-block;overflow:hidden;padding:.08em .04em 0}
+.contact h2{font-size:clamp(3rem,8.5vw,8rem);color:var(--maroon);display:inline-block;overflow:hidden;padding:.08em .04em .22em;margin-bottom:-.22em}
 .desk{display:flex;align-items:center;justify-content:center;gap:5vw;margin-top:4vh;flex-wrap:wrap}
 .desk .pol{width:11rem;transform:rotate(-7deg)}
 .desk .scallop{width:190px;height:190px;font-size:1.35rem}
